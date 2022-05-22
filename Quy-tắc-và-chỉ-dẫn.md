@@ -3,7 +3,7 @@
 VD: Không giao dịch vào buổi chiều.
 
 ### Chỉ dẫn - Màu xanh dương
-= Chỉ dẫn giao dịch có thể bị phá vỡ tùy vào từng tình huống. Chỉ dẫn có thể coi là những nguyên tắc mà ta có thể bẻ cong nó đi.
+- Chỉ dẫn giao dịch có thể bị phá vỡ tùy vào từng tình huống. Chỉ dẫn có thể coi là những nguyên tắc mà ta có thể bẻ cong nó đi.
 - Không nên phá vỡ chỉ dẫn quá nhiều và phá vỡ một cách vô tội vạ, thiếu cơ sở.
 
 VD: Nên giao dịch vào cây nến 15p đầu tiên của 1h
