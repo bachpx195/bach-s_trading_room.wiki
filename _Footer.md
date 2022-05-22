@@ -1,0 +1,1 @@
+"Vì vậy người khôn ngoan hãy giữ cho mình sự tịnh thức, nhận ra đâu là đau khổ, đâu là giới hạn để dừng lại"
