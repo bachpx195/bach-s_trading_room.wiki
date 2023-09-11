@@ -23,7 +23,7 @@ Tác động của chỉ số CPI đến kinh tế truyền thống
 
 CPI có thể ảnh hưởng đến chính sách tiền tệ của ngân hàng trung ương, đặc biệt là việc điều chỉnh lãi suất. Nếu CPI tăng, ngân hàng trung ương có thể tăng lãi suất để kiềm chế lạm phát và giữ cho giá cả ổn định. Ngược lại, nếu CPI giảm, ngân hàng trung ương có thể giảm lãi suất để kích thích tăng trưởng kinh tế.
 
-### Tác động của chỉ cố CPI đến thị trường Crypto
+## Tác động của chỉ cố CPI đến thị trường Crypto
 
 Hiện tại, thị trường crypto và Bitcoin có phản ứng đáng kể đổi với tin tức công bố chỉ số CPI. Thông thường sẽ có hai trường hợp sau:
 
